@@ -42,6 +42,10 @@ hc keybind $Mod-k     focus up
 hc keybind $Mod-l     focus right
 
 hc keybind $Mod-BackSpace   cycle_monitor
+# cycle to the next monitor and take the current tag along (tags swap monitors)
+hc keybind $Mod-Control-BackSpace \
+            substitute TAG tags.focus.name \
+            chain , cycle_monitor , use TAG
 hc keybind $Mod-Tab         cycle_all +1
 hc keybind $Mod-Shift-Tab   cycle_all -1
 hc keybind $Mod-i jumpto urgent
