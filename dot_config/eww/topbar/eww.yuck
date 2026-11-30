@@ -22,6 +22,9 @@
 (deflisten lock-state :initial '{"caps":false}'
   "~/.config/eww/topbar/scripts/lock_state.sh")
 
+(defpoll vpn-active :interval "3s" :initial "false"
+  "~/.config/eww/topbar/scripts/vpn_state.sh")
+
 (deflisten music :initial ""
   "playerctl --follow metadata --format '{{ artist }} - {{ title }}' || true")
 
@@ -70,7 +73,8 @@
 
 (defwidget locks []
   (box :class "locks" :orientation "h" :space-evenly false
-    (label :class "lock" :visible {lock-state.caps} :text "󰘲")))
+    (label :class "lock" :visible {lock-state.caps} :text "󰘲")
+    (label :class "lock vpn" :visible vpn-active :tooltip "VPN connected" :text "󰖂")))
 
 (defwidget music []
   (box :class "music"
