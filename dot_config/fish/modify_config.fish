@@ -14,6 +14,7 @@ if status is-interactive
     abbr --add --position anywhere ...... "../../../../.."
     abbr --add pls --function sudo_last
     abbr --add ct "clone-term"
+    abbr --add timew_date --position anywhere --command timew --regex '^[yt]T.*' --function _timew_date_abbr # yT/tT -> yesterday/today date, live on space
 
     ## Docker abbreviations
     abbr --add dsa "docker stop \$(docker ps -a -q) "
