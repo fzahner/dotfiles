@@ -21,6 +21,7 @@ return {
 				javascript = { "eslint_d" },
 				typescript = { "eslint_d" },
 				typescriptreact = { "eslint_d" },
+				python = { "flake8" },
 			}
 		end,
 	},

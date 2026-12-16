@@ -34,7 +34,7 @@ return {
 					"ts_ls",
 					"marksman",
 					"cssls",
-					"pylsp", -- requires flake8 linter installed
+					"basedpyright", -- flake8 linting runs via nvim-lint
 					"gopls",
 					"omnisharp",
 					"stylua",
@@ -62,15 +62,11 @@ return {
 				capabilities = capabilities,
 			})
 
-			vim.lsp.config("pylsp", {
+			vim.lsp.config("basedpyright", {
 				settings = {
-					pylsp = {
-						configurationSources = { "flake8" },
-						plugins = {
-							pycodestyle = { enabled = false },
-							pyflakes = { enabled = false },
-							mccabe = { enabled = false },
-							flake8 = { enabled = true },
+					basedpyright = {
+						analysis = {
+							typeCheckingMode = "off", -- "standard" to get type errors
 						},
 					},
 				},

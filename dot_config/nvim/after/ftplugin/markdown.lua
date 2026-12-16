@@ -1,4 +1,5 @@
 local wk = require("which-key")
+local buf = vim.api.nvim_get_current_buf()
 
 -- Bold
 vim.keymap.set("i", "<C-b>", function()

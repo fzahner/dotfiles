@@ -15,4 +15,10 @@ wk.add({
 		buffer = buf,
 		desc = "Run with terminal",
 	},
+	{
+		"<leader>cu",
+		"<cmd>TermExec cmd='uv run %' name='PythonRun'<cr>",
+		buffer = buf,
+		desc = "Run with uv in terminal",
+	},
 })
