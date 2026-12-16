@@ -12,7 +12,7 @@ import os
 import subprocess
 import sys
 
-FIRST_WEEKDAY = calendar.SUNDAY
+FIRST_WEEKDAY = calendar.MONDAY
 STATUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "status.sh")
 
 

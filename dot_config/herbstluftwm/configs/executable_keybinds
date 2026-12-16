@@ -15,6 +15,21 @@ hc keybind $Mod-Shift-r reload
 hc keybind $Mod-x close
 hc keybind $Mod-Shift-q quit
 
+
+# Tags
+tag_names=( {1..9} )
+tag_keys=( {1..9} 0 )
+
+hc rename default "${tag_names[0]}" || true
+for i in "${!tag_names[@]}" ; do
+    hc add "${tag_names[$i]}"
+    key="${tag_keys[$i]}"
+    if [ -n "$key" ] ; then
+        hc keybind "$Mod-$key" use_index "$i"
+        hc keybind "$Mod-Shift-$key" move_index "$i"
+    fi
+done
+
 # Launch apps
 hc keybind $Mod-Return spawn "${TERMINAL:-xterm}" # use your $TERMINAL with xterm as fallback
 hc keybind $Mod-t spawn kitty --single-instance
@@ -61,10 +76,6 @@ hc keybind $Mod-Shift-k     shift up
 hc keybind $Mod-Shift-l     shift right
 hc keybind $Mod-Shift-BackSpace  shift_to_monitor +1
 
-# Move the focused window to a tag
-for i in $(seq 1 9); do
-    hc keybind $Mod-Shift-$i move $i
-done
 hc keybind $Mod-Shift-period chain , move_index +1 , use_index +1
 hc keybind $Mod-Shift-comma chain , move_index -1 , use_index -1
 
@@ -133,17 +144,3 @@ hc keybind XF86AudioPlay            spawn playerctl play-pause
 # hc keybind XF86Calculator
 # hc keybind XF86AudioMedia
 # hc keybind XF86AudioStop
-
-# ---------- Tags ---------------
-tag_names=( {1..9} )
-tag_keys=( {1..9} 0 )
-
-hc rename default "${tag_names[0]}" || true
-for i in "${!tag_names[@]}" ; do
-    hc add "${tag_names[$i]}"
-    key="${tag_keys[$i]}"
-    if [ -n "$key" ] ; then
-        hc keybind "$Mod-$key" use_index "$i"
-        hc keybind "$Mod-Shift-$key" move_index "$i"
-    fi
-done
