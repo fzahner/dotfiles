@@ -20,6 +20,9 @@ vim.g.loaded_netrwPlugin = 1
 -- Set clipboard to system clipboard
 opt.clipboard = "unnamedplus"
 
+-- Keep lines visible above and below of cursor
+opt.scrolloff = 4
+
 ------------- Indentation & Line Numbers -------------------
 -- Line Wrapping
 opt.wrap = false
