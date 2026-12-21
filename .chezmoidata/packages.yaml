@@ -12,6 +12,7 @@ packages:
     - onboard
     - flameshot
     - unclutter
+    - vlc
     - playerctl
     - nautilus
     - brightnessctl
@@ -51,6 +52,7 @@ packages:
       - betterlockscreen
       - xautolock
       - wlctl-bin
+      - nodejs-live-server
     debian:
       apt:
         - trash-cli
@@ -90,3 +92,4 @@ packages:
         - texlive-full # if required
         - dragon-drop
         - wlctl # cargo install wlctl
+        - live-server # npm i live-server -g

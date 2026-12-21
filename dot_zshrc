@@ -1,7 +1,3 @@
-# zsh as fish-like second shell (fish stays the login shell)
-#
-
-
 # ---- Plugin manager bootstrap
 ANTIDOTE_HOME_DIR=${ZDOTDIR:-$HOME}/.antidote
 if [[ ! -d $ANTIDOTE_HOME_DIR ]]; then
@@ -15,6 +11,8 @@ fi
 
 # ---- General
 bindkey -e
+setopt interactivecomments
+
 
 # ---- PATH
 typeset -U path
@@ -78,3 +76,6 @@ bindkey '^[[1;3C' forward-word
 
 # ---- Prompt: run `p10k configure` to change it
 [[ -f ~/.p10k.zsh ]] && source ~/.p10k.zsh
+
+# ---- Zoxide
+eval "$(zoxide init zsh)"
