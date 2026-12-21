@@ -1,7 +1,6 @@
 return {
 	{
 		"mfussenegger/nvim-dap",
-		version = "0.10",
 		event = "VeryLazy",
 		dependencies = {
 			"rcarriga/nvim-dap-ui",

@@ -1,8 +1,8 @@
 # My Linux Desktop Dotfiles
 
-![Screenshot Neofetch/Spotify](./screenshots/spotify.png)
+![Screenshot 1](./screenshots/lazygit-fastfetch-bonsai.png)
 
-My collection of dotfiles with Herbstluftwm window manager and Neovim config, as well as multiple other small files. I have used this configuration actively on Arch Linux and Linux Mint (Ubuntu), both on X11. For these Operating Systems, the chezmoi config can also automatically install required packages.
+My collection of dotfiles with Herbstluftwm window manager and Neovim config, as well as multiple other small files. I have used this configuration actively on Arch Linux, Xubuntu and Linux Mint, all on X11. For Operating Systems, using `apt` or `pacman`/`yay` package managers, the chezmoi config can also automatically install required packages.
 
 > [!IMPORTANT]
 > To use the herbstluftwm and/or eww config, supporting software is needed. See _Installation_ for more information.
@@ -48,36 +48,41 @@ sudo chmod +x exampleFile.sh
 ## Features
 
 - Productivity focused setup for school and work
-- Lightweight and performant desktop environement
-- [Everforest](https://github.com/sainnhe/everforest)/[Gruvbox Material](https://github.com/sainnhe/gruvbox-material) based colors (green and dark) have been used throughout: In window manager, widgets, neovim, yazi file explorer, spotify, ...
+- Lightweight and performant desktop environment
+- [Everforest](https://github.com/sainnhe/everforest)/[Gruvbox Material](https://github.com/sainnhe/gruvbox-material) based colors (green and dark) have been used throughout: In window manager, widgets, neovim, yazi, spotify (with spicetify), …
 
 ### Desktop Environment
 
-![Screenshot Powermenu](./screenshots/powermenu.png)
+![Screenshot Powermenu](./screenshots/rofi-and-menu.png)
 
 - Herbstluftwm tiling window manager with custom layouts
-- Eww widgets for bar with tag and system resources overviews
+- Eww bar with tag and system resources overviews
+- Eww Power menu with system tray, calendar, notifications overview, togglable buttons
 - Rofi Application Launcher with SSH and window functionality
-
-![Screenshot Rofi](./screenshots/rofi.png)
 
 ### Neovim IDE
 
 ![Screenshot Neovim](./screenshots/nvim.png)
 
-- Out-of-the-box functionality for many languages: Python, JS/TS, Go, HTML/CSS, Lua, Tex, Rust, ...
+- Out-of-the-box functionality for many languages: Python, JS/TS, Go, HTML/CSS, Lua, Tex, Rust, …
 - Lazy-Loaded Plugins to ensure quick startup times
 
-### Other notable Programs
+### Other Notable Programs
 
 - **Terminal:**
   - Alacritty & Kitty configurations
   - Fish shell configuration
   - Custom `clone-term` command to open one or multiple terminals at the same directory location
-- **File Manager:** Yazi with custom vim-based keybinds and gruvbox colorscheme.
+- **File Manager:** Yazi with custom vim-based keybinds and gruvbox color scheme.
+
+## Dotfile Guides
+
+Under `dotfile-guides/` are documented processes related to setting up your laptop with linux.
 
 ## More Screenshots
 
-![Screenshot File Manager](./screenshots/filemanager.png)
+![Screenshot 4](./screenshots/yazi-btop-xmm.png)
 
-![Screenshot Web](./screenshots/web.png)
+![Screenshot 5](./screenshots/web.png)
+
+![Screenshot 6](./screenshots/filemanager.png)

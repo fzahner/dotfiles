@@ -17,6 +17,10 @@ fi
 # Set fish as default shell
 chsh -s /usr/bin/fish
 
+# Add user to groups (docker group may not exist on first run)
+sudo usermod -aG video,input $USER
+sudo usermod -aG docker $USER || true
+
 # Start playerctl daemon if present
 if command -v playerctld >/dev/null; then
   playerctld daemon
@@ -27,5 +31,10 @@ sudo ufw enable
 
 # Download fisher plugins
 /usr/bin/fish -c "fisher update"
+
+# Add flathub repository to flatpak
+if command -v flatpak >/dev/null; then
+  flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+fi
 
 sudo systemctl enable --now sddm.service

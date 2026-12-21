@@ -6,6 +6,7 @@ packages:
       - firefox
       - kitty
       - fish
+      - zsh
       - npm
       - rofi
       - playerctl
@@ -15,6 +16,7 @@ packages:
       - docker
       - lazygit
       - neovim
+      - openssh
       - ttf-jetbrains-mono-nerd
       - blueman
       - ttf-nerd-fonts-symbols
@@ -42,8 +44,24 @@ packages:
       - pamixer
       - tree-sitter-cli
       - go
+      # General tools
+      - vlc
+      - curl
+      - rustup
+      - nomacs
+      - btop
+      - luarocks
+      - qalculate-gtk
+      - fastfetch
+      - tlp
+      - flatpak
+      - gnome-software-plugin-flatpak
+      # Latex
+      - latexmk
+      - texlive-latex-extra
     yay:
       - ttf-google-fonts-git
       - hyprshade
       - volantes_cursors
+      - nodejs-live-server
       # - wlctl-git # security

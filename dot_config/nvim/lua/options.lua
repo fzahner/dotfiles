@@ -20,15 +20,18 @@ vim.g.loaded_netrwPlugin = 1
 -- Set clipboard to system clipboard
 opt.clipboard = "unnamedplus"
 
+-- Keep lines visible above and below of cursor
+opt.scrolloff = 4
+
 ------------- Indentation & Line Numbers -------------------
 -- Line Wrapping
 opt.wrap = false
 
 -- Specify size of an indent when using >> and <<
-opt.shiftwidth = 4
+opt.shiftwidth = 2
 
 -- Number of spaces a tab counts for
-opt.tabstop = 4
+opt.tabstop = 2
 
 -- Convert tabs to spaces
 opt.expandtab = true
@@ -50,5 +53,11 @@ opt.ignorecase = true
 opt.smartcase = true
 
 -------------- Folding ---------------
--- Allow function/class folding
-opt.foldmethod = syntax
+-- Use Treesitter for function/class folding
+opt.foldmethod = "expr"
+opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+
+-- Keep folds open when opening a buffer
+opt.foldlevel = 99
+opt.foldlevelstart = 99
+opt.foldenable = true

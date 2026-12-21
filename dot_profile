@@ -1,7 +1,12 @@
 export EDITOR=nvim
-export BROWSER=firefox
+export XCURSOR_SIZE=32
+export XCURSOR_THEME=Adwaita
+export BROWSER="flatpak run com.google.Chrome"
 
 
 # Added by Toolbox App
 export PATH="$PATH:/home/fabioz/.local/share/JetBrains/Toolbox/scripts"
 export PATH="$PATH:$HOME/go/bin"
+
+# Added by Antigravity CLI installer
+export PATH="/home/fabioz/.local/bin:$PATH"

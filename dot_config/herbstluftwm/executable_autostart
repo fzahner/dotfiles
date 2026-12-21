@@ -1,5 +1,7 @@
 #!/bin/bash
 
+pgrep -x picom >/dev/null || picom --backend glx --vsync -b # Picom compositor
+
 ~/.config/herbstluftwm/configs/setup
 ~/.config/herbstluftwm/configs/keybinds
 ~/.config/herbstluftwm/configs/theme
@@ -7,5 +9,11 @@
 ~/.config/eww/launch.sh
 # ~/.config/herbstluftwm/scripts/spotify/playerctl_launcher.sh
 ~/.config/herbstluftwm/scripts/late_monitor_detect.sh &
+
 dunst & # notification manager
+blueman-applet & # bluetooth manager
+
+xautolock -time 5 -locker "betterlockscreen --lock blur" & # Autolock after 5 minutes of inactivity
+xrdb -merge ~/.Xresources # Load xresources
+xsetroot -cursor_name left_ptr # Load pointer for desktop background
 ~/.config/herbstluftwm/services/start_services.sh
